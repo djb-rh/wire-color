@@ -18,7 +18,7 @@ Allow an evening.
 | 4 | Disc magnets, 5 mm x 3 mm | For the back, so the reader sticks to a toolbox. The pockets fit discs that measure 5.0 x 2.8 mm. | any supplier |
 | 4 | Disc magnets, 5 mm x 1.75 mm | They latch the lid over the wire. A 5 x 2 mm disc also fits its pocket. | any supplier |
 | 1 | 32 mm (1.25 in) of 1.75 mm printer filament | The hinge pin. | from the spool |
-| 1 set | The printed case | Seven rigid parts and one soft presser. | [MakerWorld (link coming soon)][makerworld] |
+| 1 set | The printed case | Seven rigid parts and one soft presser. | [MakerWorld (link coming soon)][makerworld] or [cad/](../cad/README.md) |
 
 A battery from another maker may have its plug wired the other way round. Check that its red wire lines up
 with the **+** printed beside the Feather's battery socket before you plug it in.
@@ -28,7 +28,8 @@ For the first calibration you also need a piece of **black** insulated wire and 
 
 ## 2. Print the case
 
-Get the files from [MakerWorld (link coming soon)][makerworld]. There are two prints.
+Get the files from [MakerWorld (link coming soon)][makerworld], or from the [cad folder](../cad/README.md) of this
+repository (STL files, Bambu Studio projects and the OpenSCAD source). There are two prints.
 
 | Print | Parts | Material | Settings |
 |---|---|---|---|

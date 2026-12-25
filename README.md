@@ -19,7 +19,7 @@ the wire belongs in.
 - A [TCS34725 color sensor board](https://link.amazon/B0c7OmJzR) with its own white LED
 - A [1200 mAh LiPo battery](https://www.adafruit.com/product/258), charged over USB-C
 - Five short wires, ten small screws, eight small magnets
-- A 3D-printed case: [MakerWorld (link coming soon)][makerworld]
+- A 3D-printed case: [MakerWorld (link coming soon)][makerworld], with the design files in [cad/](cad/README.md)
 
 ## Where to go next
 
@@ -28,7 +28,7 @@ the wire belongs in.
 | Build one | [docs/BUILD.md](docs/BUILD.md): parts list, wiring picture, assembly |
 | Put the firmware on the Feather | [The web installer](https://djb-rh.github.io/wire-color/), or the `.uf2` file in the [latest release](https://github.com/djb-rh/wire-color/releases/latest) |
 | Learn how to use it | [docs/USING.md](docs/USING.md) |
-| Print the case | [MakerWorld (link coming soon)][makerworld] |
+| Print the case | [MakerWorld (link coming soon)][makerworld], or the files in [cad/](cad/README.md) |
 
 ## How it works
 
@@ -57,6 +57,7 @@ the web installer page (`site/`); `tools/publish_site.sh` pushes that page to Gi
 |---|---|
 | `src/` | The firmware: `main.cpp` (sensor, screen, buttons, sleep) and `net.h` (network-cable mode) |
 | `docs/` | Build guide, user guide and their pictures |
+| `cad/` | The case: OpenSCAD source, STL files and Bambu Studio print projects ([cad/README.md](cad/README.md)) |
 | `tools/` | Flashing, logging and screen-capture scripts, the wiring-diagram generator, release scripts |
 | `web-installer/` | The installer page that GitHub Pages serves |
 

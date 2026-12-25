@@ -1,0 +1,42 @@
+# Wire colour reader, case v2: every rigid part, each the way up it prints.
+# One file because all of these print with the same settings.
+# Build: python3 ~/.claude/skills/3mf-builder/scripts/build_bambu_3mf.py <this file> --out wirecolor_case_rigid_parts_PLA-matte-black_H3C.3mf
+title      = "Wire colour reader case: rigid parts (matte black PLA)"
+printer    = "Bambu Lab H3C 0.4 nozzle"
+process    = "0.20mm Standard @BBL H3C"
+plate_type = "Textured PEI Plate"
+
+[[filament]]
+preset = "Bambu PLA Matte @BBL H3C"
+color  = "#000000"
+
+[[object]]
+name = "Tub (back on the bed)"
+[[object.part]]
+mesh = "../stl/case/v2/wirecolor_v2_tub.stl"
+filament = 1
+
+[[object]]
+name = "Lid (outer face on the bed)"
+[[object.part]]
+mesh = "../stl/case/v2/wirecolor_v2_lid.stl"
+filament = 1
+
+[[object]]
+name = "Scan cap (groove face on the bed)"
+[[object.part]]
+mesh = "../stl/case/v2/wirecolor_v2_block.stl"
+filament = 1
+
+[[object]]
+name = "Scan cap lid (outer face on the bed)"
+[[object.part]]
+mesh = "../stl/case/v2/wirecolor_v2_door.stl"
+filament = 1
+
+[[object]]
+name = "Button cap"
+copies = 3
+[[object.part]]
+mesh = "../stl/case/v2/wirecolor_v2_cap.stl"
+filament = 1

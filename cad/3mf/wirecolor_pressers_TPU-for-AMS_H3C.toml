@@ -1,0 +1,25 @@
+# Wire colour reader, case v2: the wire presser that pushes into the scan cap lid.
+# Two the same: one to fit, one spare. Bar on the bed, wedge up.
+# Its own file because it is TPU and needs fine layers + the Arachne wall generator:
+# the wedge ends in two ridges about 0.4 wide round a 0.25 deep cup. Sliced four ways
+# on 2026-12-25: 0.20 layers lose the cup (Classic lays each ridge twice, Arachne
+# leaves a 0.6 deep slot); 0.12 + Arachne prints it as drawn, one line per ridge.
+# Build: python3 ~/.claude/skills/3mf-builder/scripts/build_bambu_3mf.py <this file> --out wirecolor_pressers_TPU-for-AMS_H3C.3mf
+title      = "Wire colour reader case: wire pressers (TPU for AMS)"
+printer    = "Bambu Lab H3C 0.4 nozzle"
+process    = "0.12mm High Quality @BBL H3C"
+plate_type = "Textured PEI Plate"
+
+[settings]
+wall_generator = "arachne"
+
+[[filament]]
+preset = "Bambu TPU for AMS @BBL H3C"
+color  = "#000000"
+
+[[object]]
+name = "Wire presser (bar on the bed)"
+copies = 2
+[[object.part]]
+mesh = "../stl/case/v2/wirecolor_v2_presser.stl"
+filament = 1
