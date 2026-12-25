@@ -19,7 +19,7 @@ the wire belongs in.
 - A [TCS34725 color sensor board](https://link.amazon/B0c7OmJzR) with its own white LED
 - A [1200 mAh LiPo battery](https://www.adafruit.com/product/258), charged over USB-C
 - Five short wires, ten small screws, eight small magnets
-- A 3D-printed case: [MakerWorld (link coming soon)][makerworld], with the design files in [cad/](cad/README.md)
+- A 3D-printed case: [MakerWorld][makerworld], with the design files in [cad/](cad/README.md)
 
 ## Where to go next
 
@@ -28,7 +28,7 @@ the wire belongs in.
 | Build one | [docs/BUILD.md](docs/BUILD.md): parts list, wiring picture, assembly |
 | Put the firmware on the Feather | [The web installer](https://djb-rh.github.io/wire-color/), or the `.uf2` file in the [latest release](https://github.com/djb-rh/wire-color/releases/latest) |
 | Learn how to use it | [docs/USING.md](docs/USING.md) |
-| Print the case | [MakerWorld (link coming soon)][makerworld], or the files in [cad/](cad/README.md) |
+| Print the case | [MakerWorld][makerworld], or the files in [cad/](cad/README.md) |
 
 ## How it works
 
@@ -77,4 +77,4 @@ takes one-letter commands, listed at the top of `src/main.cpp`.
 
 [MIT](LICENSE). The pictures of the wiring were drawn from Adafruit's published board files for the Feather.
 
-[makerworld]: https://makerworld.com/ "PLACEHOLDER: replace with the case's MakerWorld page"
+[makerworld]: https://makerworld.com/en/models/3916295-wire-color-sensor-device#profileId-4549907 "Wire Color Sensor Device on MakerWorld"

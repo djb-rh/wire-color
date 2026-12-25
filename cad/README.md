@@ -1,7 +1,8 @@
 # The case
 
 Everything needed to print the case, or to change it. For how the parts go together see the
-[build guide](../docs/BUILD.md).
+[build guide](../docs/BUILD.md). The same case is on
+[MakerWorld](https://makerworld.com/en/models/3916295-wire-color-sensor-device#profileId-4549907) as a ready-to-print model.
 
 ![The case with its lid open](../docs/img/wire-color-reader-open.png)
 
