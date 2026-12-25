@@ -1,0 +1,15 @@
+{
+  "name": "Wire Color Reader",
+  "version": "1.0.0",
+  "new_install_prompt_erase": false,
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        { "path": "boot_app0.bin", "offset": 57344 },
+        { "path": "wire-color-1.0.0-app.bin", "offset": 65536 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wire Color Reader installer</title>
+<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--border:#30363d;--text:#e6edf3;--dim:#8b949e;--accent:#2f81f7}
+@media (prefers-color-scheme:light){:root{--bg:#f6f8fa;--panel:#fff;--border:#d0d7de;--text:#1f2328;--dim:#59636e;--accent:#0969da}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 16px 48px}h1{margin:0 0 4px;font-size:28px}h2{font-size:19px;margin:28px 0 8px}
+p,li{color:var(--dim)}b,strong{color:var(--text)}a{color:var(--accent)}
+.box{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin:18px 0}
+ol{padding-left:22px}li{margin:6px 0}code{background:var(--panel);border:1px solid var(--border);border-radius:5px;padding:1px 5px;color:var(--text)}
+img.shot{display:inline-block;width:240px;max-width:48%;border-radius:8px;border:1px solid var(--border);margin:12px 6px 12px 0;image-rendering:pixelated}
+img.hero{display:block;width:100%;max-width:560px;border-radius:10px;border:1px solid var(--border);margin:14px 0}
+button.install{background:#2f81f7;color:#fff;border:0;border-radius:8px;padding:12px 22px;font:600 17px system-ui,sans-serif;cursor:pointer;margin:8px 0 4px}
+button.install:hover{filter:brightness(1.1)}
+</style></head><body><main>
+<h1>Wire Color Reader</h1>
+<p>Firmware 1.0.0 for a pocket tool that names the color of a wire, for anyone who has trouble telling wire
+colors apart. It runs on an <b>Adafruit ESP32-S3 Reverse TFT Feather</b> with a <b>TCS34725</b> color sensor.
+Build guide, user guide, source and licence (MIT) are on
+<a href="https://github.com/djb-rh/wire-color">GitHub</a>.</p>
+<img class="hero" src="wire-color-reader-photo.jpg" alt="A Wire Color Reader with a green wire under its lid; the screen says GREEN and shows pins 6 and 3">
+<img class="shot" src="screen-ready.png" alt="The ready screen">
+<img class="shot" src="screen-network-orange.png" alt="Network mode showing an orange wire on pins 1 and 2">
+
+<h2>1. Install the firmware</h2>
+<div class="box">
+<ol>
+<li>Use <b>Chrome or Edge on a desktop computer</b>. Safari and Firefox cannot talk to the board.</li>
+<li>Connect the Feather to the computer with a <b>USB-C</b> cable.</li>
+<li>Put the Feather into its loader: <b>hold the D0 button, press Reset once, then let go of D0</b>. The screen
+goes dark. On a finished reader, D0 is the button nearest the top of the screen when the USB socket is on your
+left, and Reset is the small hole beside the screen (use a paperclip, gently).</li>
+<li>Click <b>Install</b> below and pick the port named <b>USB JTAG/serial debug unit</b>.</li>
+<li>When it says it is done, <b>press Reset once</b>. The reader starts.</li>
+</ol>
+<esp-web-install-button manifest="manifest.json">
+<button slot="activate" class="install">Install Wire Color Reader 1.0.0</button>
+<span slot="unsupported"><b>This browser cannot flash devices.</b> Use Chrome or Edge on a desktop computer,
+or use the drag-and-drop file below.</span>
+<span slot="not-allowed"><b>The page must be opened over https.</b></span>
+</esp-web-install-button>
+<p>Installing keeps the reader's calibration and the Feather's own boot drive.</p>
+</div>
+
+<h2>Or: drag and drop</h2>
+<div class="box"><ol>
+<li>Download <code>wire-color-1.0.0.uf2</code> from the
+<a href="https://github.com/djb-rh/wire-color/releases/latest">latest release</a>.</li>
+<li>Connect the Feather and <b>press Reset twice, quickly</b>. A drive named <b>FTHRS3BOOT</b> appears.</li>
+<li>Drag the file onto that drive. The Feather restarts by itself.</li>
+</ol></div>
+
+<h2>2. Calibrate it once</h2>
+<div class="box"><ol>
+<li><b>Hold the top button</b> (D0) for two seconds. The screen says <b>CAL 1 of 3</b>.</li>
+<li>Lay a <b>black</b> wire in the groove, shut the lid, press the <b>middle</b> button.</li>
+<li>Lay a <b>white</b> wire in the groove, shut the lid, press the <b>middle</b> button.</li>
+<li>Shut the lid on the <b>empty</b> groove and press the <b>middle</b> button.</li>
+</ol></div>
+
+<h2>3. Use it</h2>
+<div class="box">
+<p>Lay a wire in the groove, shut the lid on it and press the <b>middle</b> button. The screen names the color.
+The <b>bottom</b> button switches to network-cable mode, which shows the two RJ45 pins a wire of that color
+goes to. The reader sleeps after a minute; the middle button wakes it.</p>
+<p>The full <a href="https://github.com/djb-rh/wire-color/blob/main/docs/USING.md">user guide</a> and
+<a href="https://github.com/djb-rh/wire-color/blob/main/docs/BUILD.md">build guide</a> are on GitHub.
+The printable case is on <a href="https://makerworld.com/en/models/3916295-wire-color-sensor-device#profileId-4549907">MakerWorld</a>.</p>
+</div>
+</main></body></html>
