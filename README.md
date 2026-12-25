@@ -7,7 +7,10 @@ It is made for anyone who has trouble telling wire colors apart, for example red
 green with color blindness. It also has a mode for network cable that shows which two pins of an RJ45 plug
 the wire belongs in.
 
-![The Wire Color Reader with its lid open](docs/img/wire-color-reader-open.png)
+![A Wire Color Reader with a green wire under its lid; the screen says GREEN and shows pins 6 and 3](docs/img/wire-color-reader-photo.jpg)
+
+*A green wire from a network cable is under the lid on the right. The screen names it and shows that it goes
+to pin 6 of the plug, with its striped mate on pin 3.*
 
 | Ready screen | Network mode: an orange wire goes to pin 2, its striped mate to pin 1 |
 |---|---|
@@ -31,6 +34,8 @@ the wire belongs in.
 | Print the case | [MakerWorld][makerworld], or the files in [cad/](cad/README.md) |
 
 ## How it works
+
+![The case with its lid open, showing the groove](docs/img/wire-color-reader-open.png)
 
 The sensor sits 2 mm under a 0.5 mm slit at the bottom of a V-shaped groove. Its white LED lights the wire
 through the slit and the sensor measures the red, green and blue that come back. The lid keeps room light out

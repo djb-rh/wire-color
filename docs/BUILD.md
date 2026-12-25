@@ -3,7 +3,7 @@
 You need to solder ten joints (five wires, two ends each), print seven small parts and drive ten screws.
 Allow an evening.
 
-![The finished reader with its lid open](img/wire-color-reader-open.png)
+![A finished reader with a green wire under its lid](img/wire-color-reader-photo.jpg)
 
 ## 1. Parts
 
@@ -36,7 +36,12 @@ repository (STL files, Bambu Studio projects and the OpenSCAD source). There are
 | Rigid parts | Body, lid, scan cap, scan cap lid, three button caps | Matte black PLA | 0.20 mm layers, no supports |
 | Presser | Two wire pressers (one is a spare) | TPU, about 68D hardness (Bambu "TPU for AMS") | 0.12 mm layers, Arachne wall generator |
 
-Print in **black**, and matte if you can. A light or glossy case sends stray light back into the sensor.
+The parts around the sensor must be **black**, and matte if you can: the scan cap, the scan cap lid and the
+presser. A light or glossy part there sends stray light back into the sensor. The body, the big lid and the
+button caps can be any color; the reader in the photo above has a green lid on a grey body. Black all over is
+the simplest choice, and it is how the ready-made print project is set up.
+
+![The case with its lid open, showing the groove](img/wire-color-reader-open.png)
 
 The parts are already turned the way they print. Do not use supports.
 
@@ -173,7 +178,7 @@ Now read [how to use it](USING.md).
 |---|---|
 | **NO SENSOR** | One of the five wires is on the wrong pad or has a bad joint. Check SDA and SCL first: they are easy to swap. |
 | A **?** after the color name | It is not calibrated. See section 8. |
-| **TOO BRIGHT** | Light is getting in. Shut the lid fully; check the case is black. |
+| **TOO BRIGHT** | Light is getting in. Shut the scan cap lid fully; check the scan cap and its lid are black. |
 | Every wire reads **BLACK** | The wire is not sitting on the slit, or the sensor's LED wire (D5 to LED) is loose. |
 | Nothing on the screen | Press the middle button to wake it. If it stays dark, charge it over USB-C for a while. |
 | The lid will not stay shut | A latch magnet is the wrong way up. See section 5. |

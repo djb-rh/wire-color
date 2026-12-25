@@ -40,7 +40,8 @@ The file names use the model's own part names. This is what they are called in t
 The presser needs the fine layers and the Arachne wall generator. Its tip is two ridges about 0.4 mm wide
 around a shallow cup, and coarser settings fill the cup in or leave it out.
 
-Print in black, and matte if you can: a light or glossy case sends stray light back into the sensor.
+The scan cap, the scan cap lid and the presser must be black, and matte if you can: a light or glossy part
+around the sensor sends stray light back into it. The body, the lid and the button caps can be any color.
 
 On another printer, load the STL files and use the settings in the table. The two project files slice without
 errors in Bambu Studio, but they have not yet been printed exactly as packaged.

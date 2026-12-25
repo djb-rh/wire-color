@@ -18,6 +18,6 @@ cp "dist/wire-color-$ver-app.bin" site/
 cp ~/.platformio/packages/framework-arduinoespressif32/tools/partitions/boot_app0.bin site/
 sed -e "s/@VER@/$ver/g" web-installer/index.html > site/index.html
 sed -e "s/@VER@/$ver/g" web-installer/manifest.json > site/manifest.json
-cp docs/img/screen-ready.png docs/img/screen-network-orange.png docs/img/wire-color-reader-open.png site/
+cp docs/img/screen-ready.png docs/img/screen-network-orange.png docs/img/wire-color-reader-photo.jpg site/
 touch site/.nojekyll
 ls -la dist site
